@@ -49,8 +49,4 @@ php scripts/reset_database.php
 
 Abra o sistema novamente para recriar o banco.
 
-## Segurança e privacidade
 
-Este repositório deve usar somente dados fictícios. Uma versão real exige
-autenticação, autorização por perfil, logs, política de retenção, backups,
-criptografia e controles específicos para dados pessoais.
