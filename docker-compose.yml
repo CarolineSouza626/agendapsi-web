@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    container_name: agendapsi-web
+    ports:
+      - "8080:80"
+    volumes:
+      - agendapsi_data:/var/www/database
+    restart: unless-stopped
+
+volumes:
+  agendapsi_data:
